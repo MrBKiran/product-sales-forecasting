@@ -1,0 +1,208 @@
+{
+  "audit": {
+    "lines": 541909,
+    "kept": 527725,
+    "cancellation_lines": 9288,
+    "non_merchandise_lines": 2411,
+    "nonpositive_quantity_or_price_lines": 2485
+  },
+  "items": [
+    "85099B",
+    "22197",
+    "21212",
+    "85123A",
+    "84879",
+    "21977",
+    "15036",
+    "22616",
+    "22492",
+    "22178"
+  ],
+  "closed_days": 69,
+  "validation_weeks": [
+    "2011-10-10",
+    "2011-10-17",
+    "2011-10-24",
+    "2011-10-31"
+  ],
+  "test_weeks": [
+    "2011-11-07",
+    "2011-11-14",
+    "2011-11-21",
+    "2011-11-28"
+  ],
+  "validation": {
+    "last week": {
+      "weekly_mae": 483.825,
+      "wape": 0.745234702915014,
+      "bias": 41.925
+    },
+    "four-week average": {
+      "weekly_mae": 357.70625,
+      "wape": 0.5509742385151527,
+      "bias": 14.44375
+    },
+    "boosted trees": {
+      "weekly_mae": 369.9707848983805,
+      "wape": 0.569865277674736,
+      "bias": -13.566353110046197
+    }
+  },
+  "chosen": "four-week average",
+  "test": {
+    "last week": {
+      "weekly_mae": 497.325,
+      "wape": 0.5154695273631841,
+      "bias": -29.125
+    },
+    "four-week average": {
+      "weekly_mae": 398.68125,
+      "wape": 0.41322683457711445,
+      "bias": -128.08125
+    },
+    "boosted trees": {
+      "weekly_mae": 552.6340434576757,
+      "wape": 0.5727964795373919,
+      "bias": -295.05998808097945
+    }
+  },
+  "test_by_item": {
+    "15036": {
+      "weekly_mae": 52.3125,
+      "wape": 0.35406091370558374,
+      "bias": -21.9375,
+      "zero_sales_weeks": 0
+    },
+    "21212": {
+      "weekly_mae": 155.75,
+      "wape": 0.33858695652173915,
+      "bias": 155.75,
+      "zero_sales_weeks": 0
+    },
+    "21977": {
+      "weekly_mae": 153.5625,
+      "wape": 0.45533728687916974,
+      "bias": -114.5625,
+      "zero_sales_weeks": 0
+    },
+    "22178": {
+      "weekly_mae": 229.75,
+      "wape": 0.4927613941018767,
+      "bias": 35.875,
+      "zero_sales_weeks": 0
+    },
+    "22197": {
+      "weekly_mae": 999.625,
+      "wape": 0.30120527306967987,
+      "bias": -999.625,
+      "zero_sales_weeks": 0
+    },
+    "22492": {
+      "weekly_mae": 580.4375,
+      "wape": 0.7475048293625242,
+      "bias": 44.5625,
+      "zero_sales_weeks": 0
+    },
+    "22616": {
+      "weekly_mae": 408.1875,
+      "wape": 0.6971605465414176,
+      "bias": -44.9375,
+      "zero_sales_weeks": 0
+    },
+    "84879": {
+      "weekly_mae": 432.3125,
+      "wape": 0.3414790679304897,
+      "bias": -189.9375,
+      "zero_sales_weeks": 0
+    },
+    "85099B": {
+      "weekly_mae": 657.25,
+      "wape": 0.4690454950936664,
+      "bias": -173.375,
+      "zero_sales_weeks": 0
+    },
+    "85123A": {
+      "weekly_mae": 317.625,
+      "wape": 0.35738396624472574,
+      "bias": 27.375,
+      "zero_sales_weeks": 0
+    }
+  },
+  "test_by_week": {
+    "2011-11-07": {
+      "last week": {
+        "weekly_mae": 864.0,
+        "wape": 0.7526132404181185,
+        "bias": -401.6
+      },
+      "four-week average": {
+        "weekly_mae": 682.125,
+        "wape": 0.5941855400696864,
+        "bias": -498.775
+      },
+      "boosted trees": {
+        "weekly_mae": 790.9046583646149,
+        "wape": 0.6889413400388632,
+        "bias": -500.4615071722613
+      }
+    },
+    "2011-11-14": {
+      "last week": {
+        "weekly_mae": 515.3,
+        "wape": 0.46900882861563664,
+        "bias": 49.3
+      },
+      "four-week average": {
+        "weekly_mae": 366.725,
+        "wape": 0.3337808318922363,
+        "bias": -276.275
+      },
+      "boosted trees": {
+        "weekly_mae": 539.0016880149375,
+        "wape": 0.4905813124737758,
+        "bias": -429.5864796045893
+      }
+    },
+    "2011-11-21": {
+      "last week": {
+        "weekly_mae": 375.7,
+        "wape": 0.5012006403415155,
+        "bias": 349.1
+      },
+      "four-week average": {
+        "weekly_mae": 289.5,
+        "wape": 0.3862059765208111,
+        "bias": 189.95
+      },
+      "boosted trees": {
+        "weekly_mae": 415.5985935585575,
+        "wape": 0.5544271525594417,
+        "bias": -17.384248901102854
+      }
+    },
+    "2011-11-28": {
+      "last week": {
+        "weekly_mae": 234.3,
+        "wape": 0.2715262486962568,
+        "bias": -113.3
+      },
+      "four-week average": {
+        "weekly_mae": 256.375,
+        "wape": 0.29710858732182177,
+        "bias": 72.775
+      },
+      "boosted trees": {
+        "weekly_mae": 465.0312338925927,
+        "wape": 0.5389167156015676,
+        "bias": -232.80771664596455
+      }
+    }
+  },
+  "band": {
+    "relative_error": 0.7503778683003834,
+    "target": 0.8,
+    "test_coverage": 0.725
+  },
+  "clipped_weeks": 0,
+  "device": "CPU, Python 3.11.9"
+}
