@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How many should we order?</title>
+<meta name="description" content="See next week's forecast for a gift-shop product, then work out an order from your own stock.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
+<link rel="stylesheet" href="style.css">
+<style>:root{--accent-light:#0b7a5a;--accent-dark:#4fd0a5}</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>How many should we order?</h1>
+<p>See next week's forecast for a gift-shop product, then work out an order from your own stock.</p>
+<p class="small"><a href="#evidence">How well it works</a> &nbsp; <a href="https://github.com/MrBKiran/product-sales-forecasting">Source code</a></p>
+</div></header>
+<main>
+<div class="wrap layout">
+<div class="controls"></div>
+<section class="stage" aria-live="polite"><div id="result"></div></section>
+</div>
+<div class="wrap evidence" id="evidence"></div>
+</main>
+<footer class="wrap small muted" style="padding-bottom:32px">Data: UCI Online Retail (352), Daqing Chen, CC BY 4.0. Daily totals for ten products, derived from the original invoices.</footer>
+<div id="tip" role="tooltip"></div>
+<noscript><p class="wrap">This page needs JavaScript.</p></noscript>
+<script src="common.js"></script>
+<script src="chart.js"></script>
+<script src="model.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

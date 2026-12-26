@@ -1,5 +1,7 @@
 # Product Sales Forecasting
 
+**Live page:** https://mrbkiran.github.io/product-sales-forecasting/
+
 ## What it does
 
 A shop wants to know how many units of a product it will sell next week and how many to order. This project reads past invoices, forecasts each of the next seven days for ten regularly sold products, and turns the weekly total into an order quantity using the stock figures you type in. It also shows a range based on past forecast errors, and what was really sold.
@@ -16,6 +18,10 @@ flowchart TD
     run --> report[("reports/metrics.json")]
     run --> app["Streamlit app"]
     stock["stock.py<br/>order quantity"] --> app
+    run --> export["export.py<br/>forecasts and daily units"]
+    export --> json[("docs/data.json")]
+    json --> page["Web page<br/>order sums in the browser"]
+    stock --> page
 ```
 
 | File | What it does |
@@ -27,7 +33,9 @@ flowchart TD
 | `src/sales/run.py` | Picks a method on four weeks and tests it on the next four |
 | `src/sales/stock.py` | `max(0, demand + safety stock - on hand - arriving)`, rounded up |
 | `src/sales/sample.py` | An invented shop for the tests and the demo |
+| `src/sales/export.py` | Writes the ten products' forecasts and daily units for the web page |
 | `app/streamlit_app.py` | Pick a product and week, see the forecast, work out an order |
+| `docs/` | The web page: the forecasts, a chart and the order formula in JavaScript |
 
 The ten products are chosen from the training period only. A test replaces all later sales and checks that nothing in a forecast changes.
 
@@ -46,9 +54,19 @@ Tests run offline on invented examples and need no account.
 
 The app fits the model when it first opens, which takes a little while.
 
+## Web page
+
+`docs/` is a static page. It shows the saved forecasts and works out the order in the browser, so the stock figures you type never leave it.
+
+```
+python -m http.server -d docs
+```
+
+Then open http://localhost:8000. To refresh the page's data, run `python -m sales.export` with `PYTHONPATH=src` after the steps above. `tests/test_site.py` checks the page against the Python code and needs Node.
+
 ## Data
 
-Download [Online Retail](https://archive.ics.uci.edu/static/public/352/online+retail.zip) (UCI 352, Daqing Chen, CC BY 4.0) to `data/raw/online_retail.zip`. It is not committed here.
+Download [Online Retail](https://archive.ics.uci.edu/static/public/352/online+retail.zip) (UCI 352, Daqing Chen, CC BY 4.0) to `data/raw/online_retail.zip`. The invoices are not committed. `docs/data.json` is derived from them: daily units for the ten products plus this project's forecasts.
 
 ## Results
 
